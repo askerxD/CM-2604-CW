@@ -1,0 +1,28 @@
+{
+  "KNN": {
+    "best_params": {
+      "model__n_neighbors": 35,
+      "model__p": 2,
+      "model__weights": "uniform"
+    },
+    "best_cv_f1": 0.6055153396211865
+  },
+  "Logistic Regression": {
+    "best_params": {
+      "model__C": 0.03162277660168379,
+      "model__penalty": "l2",
+      "model__solver": "liblinear"
+    },
+    "best_cv_f1": 0.6326009788128586
+  },
+  "Random Forest": {
+    "best_params": {
+      "model__max_depth": 15,
+      "model__max_features": 0.5,
+      "model__min_samples_leaf": 11,
+      "model__min_samples_split": 5,
+      "model__n_estimators": 112
+    },
+    "best_cv_f1": 0.6383744043993271
+  }
+}

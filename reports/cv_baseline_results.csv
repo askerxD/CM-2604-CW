@@ -1,0 +1,4 @@
+,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,train_f1_mean
+KNN,0.7682,0.0063,0.5675,0.0127,0.5318,0.0184,0.5489,0.0141,0.7805,0.0085,0.6787
+Logistic Regression,0.7496,0.0139,0.5182,0.0171,0.8033,0.036,0.6298,0.0212,0.8459,0.0124,0.6342
+Random Forest,0.7787,0.0111,0.5755,0.0207,0.6341,0.0327,0.603,0.0222,0.8245,0.0128,0.989
